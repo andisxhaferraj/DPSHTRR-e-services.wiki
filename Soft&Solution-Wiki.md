@@ -1,4 +1,4 @@
-# 20/03/2018
+# 20/03/2018 (Week 3)
 
 * Participated on the meeting and giving different opinions.
 * We chose the project topic.
