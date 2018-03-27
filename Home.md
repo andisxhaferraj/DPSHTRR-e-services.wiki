@@ -1,4 +1,14 @@
-15/03/2018
+# Week 2
+
+* We chose the project topic
+* Team leader suggested Trello as one of the communication channels and everybody was assigned to open an account on Trello
+* Discussed about several feasible ideas for our project.
+* Research about DPSHTRR structure and the services that it offers
+* Scheduled a meeting with one representative from DPSHTRR
+* Research about different technologies that could be feasible with our project(Everybody had a different one)
+
+
+# Week 1
 
 This week we discussed several ideas for medium and large scale management systems such as University Management System, Hospital Management System, Cinema Management System, Prison Management System, Fitness Management System.
 We also discussed about strength and week points of every member.
