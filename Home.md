@@ -1,4 +1,13 @@
-# 20/03/2018
+# 29/03/2018 - Week 3
+
+* All group members participated and collaborated in the meeting reports
+* The team is working with Requirements Specification to finish the 1-st draft until 02/04/2018, the work has been distributed in this manner:
+  1. Andis and Olimbia is responsible about the Executive Summary, Product/Service Description and Functional Requirements
+  2. Klajdi and Mirlian is responsible about the Non-Functional and Domain Requirements.
+* Mirlian has to provide additional information to the team about the structure of DPSHTRR that he will gather from an ex-director of DPSHTRR from Elbasan Region.
+  
+
+# 20/03/2018 - Week 2
 
 * Participated on the meeting and giving different opinions.
 * We chose the project topic.
@@ -11,7 +20,7 @@
 * Planned the tasks for next week.
 
 
-# 15/03/2018
+# 15/03/2018 - Week 1
 
 * This week we discussed several ideas for medium and large scale management systems such as University Management System, Hospital Management System, Cinema Management System, Prison Management System, Fitness Management System.
 * We also discussed about strength and week points of every member.
