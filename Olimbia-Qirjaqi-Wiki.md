@@ -3,8 +3,8 @@
 * During this week I participated and collaborated in the meeting report
 * I am still working on the Requirements Specification that should be finished until Tuesday.
 * Specifically I am working on:
-   Product/ Service Description
-   Functional Requirements
+   1. Product/ Service Description
+   2. Functional Requirements
 
 
 ## Week 2 
