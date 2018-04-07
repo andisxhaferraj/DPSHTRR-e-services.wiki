@@ -1,9 +1,9 @@
-## Week4 
+## Week 4 
 For me, duty of this week was to draw the sketches.
-For this task, I had to consider:
+For this task I had to consider:
 * functional requirements
 * some of the user scenarios
-* exchange ideas with team leader
+* exchange ideas with the team leader
 
 
 ## Week 3
