@@ -1,3 +1,11 @@
+## Week4 
+For me, duty of this week was to draw the sketches.
+For this task, I had to consider:
+* functional requirements
+* some of the user scenarios
+* exchange ideas with team leader
+
+
 ## Week 3
 
 * During this week I participated and collaborated in the meeting report
