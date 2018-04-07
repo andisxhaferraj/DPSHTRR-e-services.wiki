@@ -4,11 +4,13 @@
 
 * All group members participated and collaborated in the meeting reports
 * Olimbia, Andis:
-  1.Discussing ideas and working with sketches.
-  2.Working with User Scenarios/Use cases
+  
+  1. Discussing ideas and working with sketches.
+  2. Working with User Scenarios/Use cases
+
 * Mirlian, Klajdi:
-  1.Learning UML diagrams 
-  2.Working with UML diagrams
+  1. Learning UML diagrams 
+  2. Working with UML diagrams
 
 ## **29/03/2018 - Week 3**
 
