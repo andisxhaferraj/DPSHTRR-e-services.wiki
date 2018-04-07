@@ -1,4 +1,16 @@
-# 29/03/2018 - Week 3
+##  **Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course**
+
+## **05/04/2018 - Week 4**
+
+* All group members participated and collaborated in the meeting reports
+* Olimbia, Andis:
+  1.Discussing ideas and working with sketches.
+  2.Working with User Scenarios/Use cases
+* Mirlian, Klajdi:
+  1.Learning UML diagrams 
+  2.Working with UML diagrams
+
+## **29/03/2018 - Week 3**
 
 * All group members participated and collaborated in the meeting reports
 * The team is working with Requirements Specification to finish the 1-st draft until 02/04/2018, the work has been distributed in this manner:
@@ -7,7 +19,7 @@
 * Mirlian has to provide additional information to the team about the structure of DPSHTRR that he will gather from an ex-director of DPSHTRR from Elbasan Region.
   
 
-# 20/03/2018 - Week 2
+## **20/03/2018 - Week 2**
 
 * Participated on the meeting and giving different opinions.
 * We chose the project topic.
@@ -20,7 +32,7 @@
 * Planned the tasks for next week.
 
 
-# 15/03/2018 - Week 1
+## **15/03/2018 - Week 1**
 
 * This week we discussed several ideas for medium and large scale management systems such as University Management System, Hospital Management System, Cinema Management System, Prison Management System, Fitness Management System.
 * We also discussed about strength and week points of every member.
