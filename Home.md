@@ -4,7 +4,6 @@
 
 * All group members participated and collaborated in the meeting reports
 * Olimbia, Andis:
-  
   1. Discussing ideas and working with sketches.
   2. Working with User Scenarios/Use cases
 
