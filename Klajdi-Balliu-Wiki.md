@@ -1,5 +1,15 @@
 Welcome to Klajdi Balliu Wiki
 
+Week4
+
+This week I participated in the meeting with the group, I worked also on the meeting report. 
+The work that I had to do was to deal with UML Diagrams.I exchanged some ideas with Mirlian, since both of us had to work with UML diagrams.
+
+1. Learning about UML diagrams in detail
+2. Trying to work on UML diagrams
+
+
+
 Week 3
 
 During this week, I participated the meeting with the group and then the I had to work on preparing the 1-st draft, more specific with one part of the Non-functional Requirements and the Domain Requirements. I worked mainly with Security, Data Management, Standard compliance, Portability, other Non-functional Requirements. 
