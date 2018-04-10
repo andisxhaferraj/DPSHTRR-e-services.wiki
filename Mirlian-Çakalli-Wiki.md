@@ -4,7 +4,7 @@
 **Week 4**
 This week i was part of meeting report and i gave my contribution on the work that needed to be done(sketches,User Scenarios).
 For this weak Me and Klajdi were more in responsible with learning UML Diagrams and later on working with them.
-I got a general idea of(Building Blocks of UML, its Architecture, Modeling types, Standard Diagrams, Class diagrams, Object diagrams, Component Diagrams, Deployment diagrams, Interaction diagrams, Statechart diagram, Activity diagram).
+I got a general idea of(Building Blocks of UML, its Architecture, Modeling types, Standard Diagrams, Class diagrams, Object diagrams, Component Diagrams, Deployment diagrams, Interaction diagrams, Statechart diagram and Activity diagram).
 
 
 **Week 3**
