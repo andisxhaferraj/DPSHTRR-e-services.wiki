@@ -1,3 +1,10 @@
+## Week 5 ### 10.04-17.04
+This week I have to take care of User Scenarios.
+To complete this task I will consider:
+* Te Users described in the documentation
+* The functional requirements
+
+
 ## Week 4 
 For me, duty of this week was to draw the sketches.
 For this task I had to consider:
