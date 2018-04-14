@@ -1,11 +1,25 @@
 ##  **Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course**
 
+## **12/04/2018 - Week 5**
+
+* All group members participated and collaborated in the meeting reports
+* Olimbia, Andis:
+  1. Have to finish User Scenarios
+  2. Working with User Cases Diagrams
+  3. Review the final work from all members
+  4. Making small changes to the first draft of Requirements Specifications
+
+* Mirlian, Klajdi:
+  1. Working with User Cases
+  2. Cooperate to the final review
+  3. Making changes to the structure of non-functional requirements.
+  
 ## **05/04/2018 - Week 4**
 
 * All group members participated and collaborated in the meeting reports
 * Olimbia, Andis:
   1. Discussing ideas and working with sketches.
-  2. Working with User Scenarios/Use cases
+  2. Working with User Scenarios
 
 * Mirlian, Klajdi:
   1. Learning UML diagrams 
