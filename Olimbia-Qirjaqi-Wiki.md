@@ -1,8 +1,8 @@
-## Week 5 ### 10.04-17.04
+## Week 5    (10.04-17.04)
 This week I have to take care of User Scenarios.
 To complete this task I will consider:
-* Te Users described in the documentation
-* The functional requirements
+* The Users described in the documentation
+* The functional requirements 
 
 
 ## Week 4 
