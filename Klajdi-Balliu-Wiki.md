@@ -1,6 +1,6 @@
 Welcome to Klajdi Balliu Wiki
 
-## **Week5**
+## **Week 5**
 My duty for this week was:
 
 * To work with the User Cases.
@@ -9,7 +9,7 @@ My duty for this week was:
  
 
 
-## **Week4**
+## **Week 4**
 
 This week I participated in the meeting with the group, I worked also on the meeting report. 
 The work that I had to do was to deal with UML Diagrams.I exchanged some ideas with Mirlian, since both of us had to work with UML diagrams.
