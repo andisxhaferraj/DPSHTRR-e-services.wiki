@@ -1,6 +1,14 @@
 Welcome to Klajdi Balliu Wiki
 
-Week4
+## **Week5**
+My duty for this week was:
+
+* To work with the User Cases.
+* To make some changes in the previous draft of the Requirements Specifications
+ 
+
+
+## **Week4**
 
 This week I participated in the meeting with the group, I worked also on the meeting report. 
 The work that I had to do was to deal with UML Diagrams.I exchanged some ideas with Mirlian, since both of us had to work with UML diagrams.
@@ -10,15 +18,15 @@ The work that I had to do was to deal with UML Diagrams.I exchanged some ideas w
 
 
 
-Week 3
+## **Week 3**
 
 During this week, I participated the meeting with the group and then the I had to work on preparing the 1-st draft, more specific with one part of the Non-functional Requirements and the Domain Requirements. I worked mainly with Security, Data Management, Standard compliance, Portability, other Non-functional Requirements. 
 
-Week 2
+## **Week 2**
 
 During this week I checked the portal of 'DPSHTRR' and more in details the services they offered and documents required for a specific service. I also researched about Laravel and I saw some tutorials about it.
 
-Week 1
+## **Week 1**
 
 Since this was the first meeting, we just discussed about the topic that we will work on the project, and gave some ideas for it.
 
