@@ -4,7 +4,8 @@ Welcome to Klajdi Balliu Wiki
 My duty for this week was:
 
 * To work with the User Cases.
-* To make some changes in the previous draft of the Requirements Specifications
+* To cooperate with the final review
+* To make some changes in the previous draft of the Requirements Specifications, more specif in Non-Functional Requirements
  
 
 
