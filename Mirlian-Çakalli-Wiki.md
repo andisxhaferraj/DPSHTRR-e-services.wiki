@@ -1,5 +1,12 @@
 **Welcome to **Mirlian Çakalli** Wiki**
 
+**Week 5**
+
+During this week i worked on:
+       1. User Cases 
+       2. Cooperated to the final review
+       3. Made changes to the Non Functional requirements
+
 
 **Week 4**
 
