@@ -1,5 +1,15 @@
 Welcome to Klajdi Balliu Wiki
 
+## **Week 6**
+This is the week after the midterm, this week:
+* Review of all the draft
+* Learning about UML
+* Next week I and Mirlian will deal with Activity Diagram & Collaboration Diagram
+
+* To work with the User Cases.
+* To cooperate with the final review
+* To make some changes in the previous draft of the Requirements Specifications, more specif in Non-Functional Requirements
+
 ## **Week 5**
 My duty for this week was:
 
