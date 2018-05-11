@@ -1,4 +1,24 @@
-## Week 5    (10.04-17.04)
+### _Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course_
+***
+
+
+## Week 8     (8.05 - 15.05)
+My duty for this week is to:
+* Review the use cases 
+* Draw the state diagrams
+* Draw the sequence diagrams
+
+
+## Week 7
+Midterms Week
+
+
+## Week 6    (17.04 - 24.04)
+This was the week before the midterms.
+None of us was obligated to show the work on next Tuesday
+
+
+## Week 5    (10.04 - 17.04)
 This week I have to take care of User Scenarios.
 To complete this task I will consider:
 * The Users described in the documentation
@@ -33,5 +53,3 @@ I also researched about Symfony.
 
 First week I did a general research on the topic of Software Engineering.
 I focused on Management System ideas such as Hospital Management System or Cinema Management System.
-
-
