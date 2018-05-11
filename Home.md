@@ -17,7 +17,7 @@
   3. Review all diagrams gathered 
 
 
-## **23/05/2018 - Week 8**
+## **23/05/2018 - Week 7**
 * Midterms Week
 
 
