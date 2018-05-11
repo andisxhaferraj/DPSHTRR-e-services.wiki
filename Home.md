@@ -1,8 +1,34 @@
 ##  **Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course**
 
+## **10/05/2018 - Week 7**
+* All group members participated and collaborated in the meeting report
+* Olimbia:
+  1. Review Use Cases
+  2. Sequence Diagrams
+  3. State Diagrams
+
+* Klajdi & Mirlian:
+  1. Activity Diagrams
+  2. Collaboration Diagrams
+
+* Andis:
+  1. DFD Diagrams
+  2. ER Diagrams
+  3. Review all diagrams gathered 
+
+
+
+
+## **19/04/2018 - Week 6**
+* All group members participated and collaborated in the meeting report
+* A general discussion about the workflow after midterms was done
+* Since midterms week is ahead, no work was done during that week
+
+
+
 ## **12/04/2018 - Week 5**
 
-* All group members participated and collaborated in the meeting reports
+* All group members participated and collaborated in the meeting report
 * Olimbia, Andis:
   1. Have to finish User Scenarios
   2. Working with User Cases Diagrams
@@ -16,7 +42,7 @@
   
 ## **05/04/2018 - Week 4**
 
-* All group members participated and collaborated in the meeting reports
+* All group members participated and collaborated in the meeting report
 * Olimbia, Andis:
   1. Discussing ideas and working with sketches.
   2. Working with User Scenarios
@@ -27,7 +53,7 @@
 
 ## **29/03/2018 - Week 3**
 
-* All group members participated and collaborated in the meeting reports
+* All group members participated and collaborated in the meeting report
 * The team is working with Requirements Specification to finish the 1-st draft until 02/04/2018, the work has been distributed in this manner:
   1. Andis and Olimbia is responsible about the Executive Summary, Product/Service Description and Functional Requirements
   2. Klajdi and Mirlian is responsible about the Non-Functional and Domain Requirements.
