@@ -1,11 +1,16 @@
 Welcome to Klajdi Balliu Wiki
 
-## **Week 6**
+## **Week 8**
 This is the week after the midterm, this week:
 * Review of all the draft
 * Learning about UML
 * Next week I and Mirlian will deal with Activity Diagram & Collaboration Diagram
 
+## **Week 7**
+* Midterms Week
+
+## **Week 6**
+* A general discussion is done about the work done till now.
 
 ## **Week 5**
 My duty for this week was:
