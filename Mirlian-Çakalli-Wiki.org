@@ -1,10 +1,12 @@
+*** Week 8 
+
+     * After the week of midterms Made a total review of the work that was done.
+     * Studying UML Diagram
+     * Me & Klajdi were assigned to make activity & Collaboration diagram.
 
 *** week 7
-After the week of midterms,
 
-     * Made a total review of the work that was done.
-     * Started to study UML.
-     * Me & Klajdi were assigned to make activity & Collaboration diagram for the next week. 
+     * Midterm Week
 
 *** Week 6
      * A general discussion about the workflow till now.
