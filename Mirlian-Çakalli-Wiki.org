@@ -1,11 +1,15 @@
 
-*** week 6
+*** week 7
 After the week of midterms,
 
      * Made a total review of the work that was done.
      * Started to study UML.
      * Me & Klajdi were assigned to make activity & Collaboration diagram for the next week. 
 
+*** Week 6
+     * A general discussion about the workflow till now.
+     * No work to be done since midterms are ahead.
+     * Participated in meeting report
 
 *** Week 5
 
