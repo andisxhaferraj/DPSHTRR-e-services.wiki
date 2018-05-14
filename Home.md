@@ -6,6 +6,7 @@
   1. Review Use Cases
   2. Sequence Diagrams
   3. State Diagrams
+  4. Collaboration Diagrams
 
 * Klajdi & Mirlian:
   1. Activity Diagrams
