@@ -4,9 +4,10 @@
 
 ## Week 8     (8.05 - 15.05)
 My duty for this week is to:
-* Review the use cases 
-* Draw the state diagrams
-* Draw the sequence diagrams
+* Review the Use Cases 
+* Draw the State Diagrams
+* Draw the Sequence Diagrams
+* Draw the Collaboration Diagrams
 
 
 ## Week 7
