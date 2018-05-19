@@ -1,5 +1,21 @@
 ##  **Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course**
 
+
+## **10/05/2018 - Week 9**
+* All group members participated and collaborated in the meeting report
+* Klajdi & Mirlian:
+  1.Work with the remaining(structural) diagrams
+  2.Making revision of the Activity Diagrams
+
+* Andis:
+  1. Starting with the implementation of the project
+  2. Review all diagrams gathered
+
+* Olimbia:
+  1. Review State Diagrams and Use Cases
+  2. Working with implementation of the project in parallel with Andis.
+
+
 ## **10/05/2018 - Week 8**
 * All group members participated and collaborated in the meeting report
 * Olimbia:
