@@ -1,7 +1,13 @@
+*** Week 9
+
+     * Participated in meeting report.
+     * Made revision of Activity Diagram.
+     * Worked with Structural Diagram(Class, Object, Component, Deployment) in Group with Klajdi.
+
 *** Week 8 
 
      * After the week of midterms Made a total review of the work that was done.
-     * Studying UML Diagram
+     * Studying UML Diagram.
      * Me & Klajdi were assigned to make activity & Collaboration diagram.
 
 *** week 7
