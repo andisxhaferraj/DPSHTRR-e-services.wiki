@@ -2,6 +2,13 @@
 ***
 
 
+
+## Week 9 (15.05 - 22.05)
+This week I had to 
+* Review a couple of Use Cases And State Diagrams
+* Work on implementation of the project (coding)
+
+ 
 ## Week 8     (8.05 - 15.05)
 My duty for this week is to:
 * Review the Use Cases 
