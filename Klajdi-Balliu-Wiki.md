@@ -1,4 +1,10 @@
 Welcome to Klajdi Balliu Wiki
+## **Week 8**
+
+This week:
+
+* I had to make a revision of Activity Diagrams
+* I worked in group with Mirlian for the structural Diagram(Class,Object,Deployment,Component)
 
 ## **Week 8**
 This is the week after the midterm, this week:
