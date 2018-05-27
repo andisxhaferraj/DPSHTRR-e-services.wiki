@@ -1,5 +1,15 @@
 ##  **Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course**
 
+## **24/05/2018 - Week 10**
+* All group members participated and collaborated in the meeting report
+* Klajdi & Mirlian:
+  1.Doing a brief revision of final document in order to be ready for the deadline.
+
+* Andis & Olimbia:
+  1. Finishing most of the implementation of the project
+
+
+
 
 ## **17/05/2018 - Week 9**
 * All group members participated and collaborated in the meeting report
