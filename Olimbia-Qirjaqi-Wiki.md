@@ -1,6 +1,10 @@
 ### _Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course_
-***
 
+
+***
+## Week 10 (22.05 - 29.05)
+* Taking a last look at the documentation 
+* Working on the code of the system
 
 
 ## Week 9 (15.05 - 22.05)
