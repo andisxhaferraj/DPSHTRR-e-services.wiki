@@ -2,7 +2,7 @@
 
      * Was part  and Contributed on meeting report.
      * Did restructuring of Final document.
-     * Added all components missing on Final document(behavioral + structural diagrams).
+     * Added all components on Final document(behavioral + structural diagrams).
      
 *** Week 9
 
