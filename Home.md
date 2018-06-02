@@ -11,12 +11,12 @@
   2. Work with implementation of the project
 
 * Andis:
- 1. Work with implementation of the project
- 2. Gathering and review the final document
+  1. Work with implementation of the project
+  2. Gathering and review the final document
 
 * Mirlian:
- 1. Merge all the diagrams to the final document
- 2. Work with implementation of complains
+  1. Merge all the diagrams to the final document
+  2. Work with implementation of complains
 
 
 
