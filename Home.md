@@ -21,9 +21,6 @@
 
 
 
-* Andis & Olimbia:
-  1. Finishing most of the implementation of the project
-
 ## **24/05/2018 - Week 10**
 * All group members participated and collaborated in the meeting report
 * Klajdi & Mirlian:
