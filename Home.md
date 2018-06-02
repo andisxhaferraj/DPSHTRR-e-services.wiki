@@ -3,20 +3,20 @@
 ## **28/05/2018 - Week 11**
 * All group members participated and collaborated in the meeting report
 * Klajdi:
-  1.Work with SPM.
-  2.Work with implementation of complains
+  1. Work with SPM.
+  2. Work with implementation of complains
 
 * Olimbia:
-  1.Review the state diagrams
-  2.Work with implementation of the project
+  1. Review the state diagrams
+  2. Work with implementation of the project
 
 * Andis:
- 1.Work with implementation of the project
- 2.Gathering and review the final document
+ 1. Work with implementation of the project
+ 2. Gathering and review the final document
 
 * Mirlian:
- 1.Merge all the diagrams to the final document
- 2.Work with implementation of complains
+ 1. Merge all the diagrams to the final document
+ 2. Work with implementation of complains
 
 
 
@@ -27,10 +27,10 @@
 ## **24/05/2018 - Week 10**
 * All group members participated and collaborated in the meeting report
 * Klajdi & Mirlian:
-  1.Doing a brief revision of final document in order to be ready for the deadline.
+  1. Doing a brief revision of final document in order to be ready for the deadline.
 
 * Andis & Olimbia:
-  1.Finishing most of the implementation of the project
+  1. Finishing most of the implementation of the project
 
 
 
@@ -38,8 +38,8 @@
 ## **17/05/2018 - Week 9**
 * All group members participated and collaborated in the meeting report
 * Klajdi & Mirlian:
-  1.Work with the remaining(structural) diagrams
-  2.Making revision of the Activity Diagrams
+  1. Work with the remaining(structural) diagrams
+  2. Making revision of the Activity Diagrams
 
 * Andis:
   1. Starting with the implementation of the project
