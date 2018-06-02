@@ -1,3 +1,8 @@
+*** Week 11
+
+     * Merged all the diagrams to the final document 
+     * Working with the implementation of `Complain`
+ 
 *** Week 10
 
      * Was part  and Contributed on meeting report.
