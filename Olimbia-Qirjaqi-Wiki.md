@@ -1,6 +1,13 @@
 ### _Note: Week 1 corresponds to week 2 of the academic calendar, since the 1-st week was just an introduction to the course_
 
 
+## Week 11 (29.05 - 5.06)
+During this last week: 
+* I finalised State Diagrams.
+* I am still working on the implementation of the code.
+* Specifically in 'Services','Financier' and 'Employee' sections.
+
+
 ***
 ## Week 10 (22.05 - 29.05)
 * Taking a last look at the documentation 
