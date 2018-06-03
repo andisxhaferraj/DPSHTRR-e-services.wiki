@@ -5,7 +5,7 @@
 During this last week: 
 * I finalised State Diagrams.
 * I am still working on the implementation of the code.
-* Specifically in 'Services','Financier' and 'Employee' sections.
+* Specifically in 'Services', 'Financier' and 'Employee' sections.
 
 
 ***
