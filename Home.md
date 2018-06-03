@@ -9,7 +9,7 @@
 * Olimbia:
   1. Review the state diagrams
   2. Review the final document
-  2. Work with implementation of the project
+  3. Work with implementation of the project
 
 * Andis:
   1. Work with implementation of the project
