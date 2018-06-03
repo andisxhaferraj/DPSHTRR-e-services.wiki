@@ -7,9 +7,8 @@
   2. Work with implementation of complains
 
 * Olimbia:
-  1. Review the state diagrams
-  2. Review the final document
-  3. Work with implementation of the project
+  1. Review the state diagrams and final document
+  2. Work with implementation of the project
 
 * Andis:
   1. Work with implementation of the project
