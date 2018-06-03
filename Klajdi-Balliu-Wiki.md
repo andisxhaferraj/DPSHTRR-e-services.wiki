@@ -1,9 +1,17 @@
 Welcome to Klajdi Balliu Wiki
+
+## **Week 11**
+This week:
+
+* Worked with SPM.
+
 ## **Week 10**
+
 This week:
 * Participated in the meeting report
 * Worked with Structural Diagram in Group with Mirlian.
 * Made also a brief review of the final document
+
 ## **Week 9**
 
 This week:
