@@ -3,7 +3,7 @@ Welcome to Klajdi Balliu Wiki
 ## **Week 11**
 This week:
 
-* Worked with SPM.
+* I Worked and implemented SPM.
 
 ## **Week 10**
 
